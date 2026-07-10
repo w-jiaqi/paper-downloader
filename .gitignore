@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*_papers/
+*_papers.zip
+*_Semantic_Scholar/
+*_Semantic_Scholar.zip

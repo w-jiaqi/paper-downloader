@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-scholar-paper-downloader"
+version = "1.0.0"
+description = "Download an author's open-access papers using the Semantic Scholar API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "w-jiaqi"}]
+dependencies = []
+
+[project.scripts]
+paper-downloader = "paper_downloader:main"
+
+[tool.setuptools]
+py-modules = ["paper_downloader"]
